@@ -31,15 +31,15 @@ wrk -t12 -c400 -d10s http://127.0.0.1:8080/status
 Running 10s test @ http://127.0.0.1:8080/status
   12 threads and 400 connections
   Thread Stats   Avg      Stdev     Max   +/- Stdev
-    Latency     3.67ms    4.55ms 211.36ms   94.93%
-    Req/Sec    10.01k     2.21k   27.91k    85.80%
-  1,198,887 requests in 10.09s, 379.59MB read
-Requests/sec: 118,792.88
-Transfer/sec:     37.61MB
+    Latency     3.00ms    1.66ms  30.96ms   75.99%
+    Req/Sec    11.24k     1.26k   21.01k    87.65%
+  1349032 requests in 10.09s, 427.13MB read
+Requests/sec: 133654.56
+Transfer/sec:     42.32MB
 Non-2xx or 3xx responses: 0
 ```
-- **Throughput**: **1,332,165 requests/second**
-- **Average Latency**: **3.04ms**
+- **Throughput**: **133,654.56 requests/second**
+- **Average Latency**: **3.00ms**
 - **Success Rate**: **100%** (0 failed requests)
 
 ## Getting Started
