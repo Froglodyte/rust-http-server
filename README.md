@@ -38,8 +38,8 @@ Requests/sec: 118,792.88
 Transfer/sec:     37.61MB
 Non-2xx or 3xx responses: 0
 ```
-- **Throughput**: **118,792.88 requests/second**
-- **Average Latency**: **3.67ms**
+- **Throughput**: **1,332,165 requests/second**
+- **Average Latency**: **3.04ms**
 - **Success Rate**: **100%** (0 failed requests)
 
 ## Getting Started
